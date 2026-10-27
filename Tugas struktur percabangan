@@ -1,0 +1,14 @@
+#program menentukan kelompok usia
+umur = int(input(" Masukan umur anda = "))
+if umur <= 5 :
+    print(" Anda Balita ")
+elif umur <= 12 :
+    print(" Anda Kanak-kanak ")
+elif umur <= 15 :
+    print(" Anda Remaja ")
+elif umur <= 25 :
+    print(" Anda muda ") 
+elif umur <= 40 :
+    print(" Anda Dewasa")
+else : 
+    print ( " Anda Lansia ")
