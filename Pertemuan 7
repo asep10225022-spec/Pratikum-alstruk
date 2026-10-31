@@ -1,0 +1,22 @@
+#program menghitung nilai ujian
+nilai=int(input(" Masukan nilai Anda = "))
+if nilai >= 60 :
+  print (" anda lulus ")
+elif nilai >= 40 :
+  print (" Anda Remidi ")
+else :
+  print (" Anda Tidak lulus ")
+
+# program menentukan kelompok umur
+umur = int(input(" Masukan Umur Anda = "))
+if umur <= 5 :
+  print (" anda balita ")
+elif umur <= 12 :
+  print (" anda Kanak-kanak ")
+elif umur <= 19 :
+  print (" Anda Remaja ")
+else :
+  print (" Anda Dewasa ")
+
+for i in range (5):
+  print ("STTC")
