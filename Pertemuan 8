@@ -1,0 +1,81 @@
+from array import array
+
+# Array hanya untuk angka dengan tipe sama
+# "i" berarti integer
+angka = array("i", [10, 20, 30, 40])
+
+# Mengakses elemen
+print(angka[0])       # 10
+print(angka[2])       # 30
+
+# Mengubah elemen
+angka[1] = 25
+print(angka)          # array('i', [10, 25, 30, 40])
+
+# Menambah elemen
+angka.append(50)
+print(angka)          # array('i', [10, 25, 30, 40, 50])
+
+# Menampilkan semua elemen
+for nilai in angka:
+    print(nilai)
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
+
+class LinkedList:
+    def __init__(self):
+        self.head = None
+
+    def tambah_di_akhir(self, data):
+        node_baru = Node(data)
+
+        if self.head is None:
+            self.head = node_baru
+            return
+
+        sekarang = self.head
+        while sekarang.next is not None:
+            sekarang = sekarang.next
+
+        sekarang.next = node_baru
+
+    def tampilkan(self):
+        sekarang = self.head
+        while sekarang is not None:
+            print(sekarang.data, end=" -> ")
+            sekarang = sekarang.next
+        print("None")
+
+
+# Contoh penggunaan
+linked_list = LinkedList()
+linked_list.tambah_di_akhir(10)
+linked_list.tambah_di_akhir(20)
+linked_list.tambah_di_akhir(30)
+
+linked_list.tampilkan()
+# Output: 10 -> 20 -> 30 -> None
+
+# Tuple tidak dapat diubah setelah dibuat
+mahasiswa = ("Budi", 20, "Informatika")
+
+# Mengakses elemen
+print(mahasiswa[0])   # Budi
+print(mahasiswa[1])   # 20
+
+# Menampilkan seluruh tuple
+print(mahasiswa)      # ('Budi', 20, 'Informatika')
+
+# Menampilkan jumlah elemen
+print(len(mahasiswa)) # 3
+
+# Tuple tidak bisa diubah
+# mahasiswa[0] = "Andi"  # Ini akan error
+
+# Bisa dibuat tuple baru dari tuple lama
+mahasiswa_baru = mahasiswa + ("Semester 3",)
+print(mahasiswa_baru)
+# ('Budi', 20, 'Informatika', 'Semester 3')
