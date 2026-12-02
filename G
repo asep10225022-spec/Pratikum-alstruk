@@ -1,0 +1,23 @@
+public class GanjilGenapWhile {
+    public static void main(String[] args) {
+        System.out.println("=== BILANGAN GANJIL (WHILE-LOOP) ===");
+        int i = 0;
+        while (i < 1000) {
+            i++;
+            if (i % 2 == 0) {
+                continue; // Lewati jika bilangan genap
+            }
+            System.out.print(i + " ");
+        }
+
+        System.out.println("\n\n=== BILANGAN GENAP (WHILE-LOOP) ===");
+        int j = 0;
+        while (j < 1000) {
+            j++;
+            if (j % 2 != 0) {
+                continue; // Lewati jika bilangan ganjil
+            }
+            System.out.print(j + " ");
+        }
+    }
+}
